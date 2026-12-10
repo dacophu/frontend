@@ -64,9 +64,9 @@ const Header = () => {
 					<div className="row">
 						<div className="col-md-4 clearfix">
 							<div className="logo pull-left">
-								<a href="index.html">
+								<Link to="/">
 									<img src="images/home/logo.png" alt="" />
-								</a>
+								</Link>
 							</div>
 							<div className="btn-group pull-right clearfix">
 								<div className="btn-group">
@@ -126,9 +126,9 @@ const Header = () => {
 										</a>
 									</li>
 									<li>
-										<a href="cart.html">
+										<Link to="/cart">
 											<i className="fa fa-shopping-cart" /> Cart
-										</a>
+										</Link>
 									</li>
 									<li>
 										<Link to="/login">
