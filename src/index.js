@@ -8,6 +8,10 @@ import Home from "./components/Home";
 import Account from "./components/Account";
 import Login from "./components/Login";
 import Cart from "./components/Cart";
+import Vdu1 from "./bai11/Vdu1";
+import Vdu2 from "./bai11/Vdu2";
+import Login1 from "./bai11/Login1";
+import Login2 from "./bai11/Login2";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 
@@ -20,6 +24,10 @@ root.render(
 					<Route path="/account" element={<Account />} />
 					<Route path="/login" element={<Login />} />
 					<Route path="/cart" element={<Cart />} />
+					<Route path="/bai11_1" element={<Vdu1 />} />
+					<Route path="/bai11_2" element={<Vdu2 />} />
+					<Route path="/bai11_login1" element={<Login1 />} />
+					<Route path="/bai11_login2" element={<Login2 />} />
 				</Routes>
 			</App>
 		</BrowserRouter>
