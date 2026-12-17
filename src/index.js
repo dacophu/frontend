@@ -21,6 +21,8 @@ import MultipleInput from "./bai13/MultipleInput";
 import Register from "./components/Register";
 import RegisterForm from "./bai16/Register";
 import LoginForm from "./bai16/Login";
+import A18_1 from "./bai18/bai1/A";
+import A18_2 from "./bai18/bai2/A";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 
@@ -46,6 +48,8 @@ root.render(
 					<Route path="/bai13_multiple" element={<MultipleInput />} />
 					<Route path="/bai16_register" element={<RegisterForm />} />
 					<Route path="/bai16_login" element={<LoginForm />} />
+					<Route path="/bai18_1" element={<A18_1 />} />
+					<Route path="/bai18_2" element={<A18_2 />} />
 				</Routes>
 			</App>
 		</BrowserRouter>
