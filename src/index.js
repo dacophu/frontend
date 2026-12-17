@@ -18,6 +18,9 @@ import InputTest from "./bai13/InputTest";
 import TextareaTest from "./bai13/TextareaTest";
 import SelectTest from "./bai13/SelectTest";
 import MultipleInput from "./bai13/MultipleInput";
+import Register from "./components/Register";
+import RegisterForm from "./bai16/Register";
+import LoginForm from "./bai16/Login";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 
@@ -30,6 +33,7 @@ root.render(
 					<Route path="/account" element={<Account />} />
 					<Route path="/login" element={<Login />} />
 					<Route path="/cart" element={<Cart />} />
+					<Route path="/register" element={<Register />} />
 					<Route path="/bai11_1" element={<Vdu1 />} />
 					<Route path="/bai11_2" element={<Vdu2 />} />
 					<Route path="/bai11_login1" element={<Login1 />} />
@@ -40,6 +44,8 @@ root.render(
 					<Route path="/bai13_textarea" element={<TextareaTest />} />
 					<Route path="/bai13_select" element={<SelectTest />} />
 					<Route path="/bai13_multiple" element={<MultipleInput />} />
+					<Route path="/bai16_register" element={<RegisterForm />} />
+					<Route path="/bai16_login" element={<LoginForm />} />
 				</Routes>
 			</App>
 		</BrowserRouter>
