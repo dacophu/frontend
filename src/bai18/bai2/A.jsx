@@ -11,7 +11,9 @@ const A = () => {
 	}, []);
 
 	const fetchData = async () => {
-		const response = await axios("http://jsonplaceholder.typicode.com/users");
+		const response = await axios.get(
+			"http://jsonplaceholder.typicode.com/users",
+		);
 		let data = response.data;
 		setData(data[0]);
 		setIsLoading(false);
